@@ -2,4 +2,4 @@
 
 ## Deliverables
 
-<a href=https://www.lucidchart.com/documents/view/cd173d95-cf23-453b-898d-77de9f2e21c0 target=blank>Organizational Chart</a>
+<a href=https://https://www.lucidchart.com/publicSegments/view/61617177-8fae-4d2f-af4d-ca734428fea0/image.jpeg target=blank>Organizational Chart</a>

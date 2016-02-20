@@ -1,5 +1,5 @@
 ###PERT Chart
-<a href=https://github.com/Bobulator/Pandemic/blob/master/wikiImages/PertChart.jpg target=blank>can be viewed here</a>
+<a href=https://github.com/Bobulator/Pandemic/blob/master/wikiImages/PertChart.jpg target=blank>Can be viewed here</a>
 
 ###Gantt Charts
 <a href=https://app.smartsheet.com/b/publish?EQBCT=e560c36560cb4cfdb2894872ac364e7f target=blank>Front End</a>

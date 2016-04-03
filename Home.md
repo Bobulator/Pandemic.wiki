@@ -12,5 +12,7 @@
 
 <a href=https://docs.google.com/document/d/1aCcXr1EpEHN3nqdADRyC-dhiLk4FP0ALswdFLw8PLQo/edit?usp=sharing target=blank5>Test Plan and Specification</a>
 
+<a href=https://youtu.be/jIWyVjIRkj0 target=blank6>Team Video</a>
+
 ## Team Links
 <a href=https://sethrobertson.github.io/GitBestPractices/ target=blank5>Good Github Practices</a>
